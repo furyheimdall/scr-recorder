@@ -1,0 +1,13 @@
+app/bin/
+app/obj/
+artifacts/
+tools/ffmpeg/
+.craft/
+*.user
+*.suo
+.vs/
+# Private recordings and recoverable source tracks do not belong in Git.
+*.mp4
+*.mp4.parts/
+*.mkv
+*.pcm
